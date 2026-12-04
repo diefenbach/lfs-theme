@@ -30,3 +30,21 @@ jobs:
         run: |
           percent=$(python3 -c "import json; print(round(json.load(open('coverage.json'))['totals']['percent_covered']))")
           echo "Coverage: ${percent}%" >> "$GITHUB_STEP_SUMMARY"
+
+  css:
+    # The built CSS is committed; rebuilding it from the SCSS must give the same files, or a build was forgotten.
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: lfs_theme
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v6
+        with:
+          node-version: "24"
+          cache: npm
+          cache-dependency-path: lfs_theme/package-lock.json
+      - run: npm ci
+      - run: npm run build:css
+      - name: Built CSS matches the SCSS
+        run: git diff --exit-code -- static/lfs_theme/css static/lfs_theme/vendor/bootstrap/bootstrap.min.css

@@ -43,6 +43,8 @@ CSS and the vendored libraries (Bootstrap, Bootstrap Icons, Swiper, htmx) are bu
     npm run build        # vendor files and CSS
     npm run build:css    # theme CSS and Bootstrap, after changing the SCSS
 
+Commit the built CSS with the SCSS; CI rebuilds it and fails when the two differ.
+
 Tests, with the published django-lfs and add-ons from PyPI (needs uv)::
 
     uv sync --all-groups
