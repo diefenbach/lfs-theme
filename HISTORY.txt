@@ -1,0 +1,50 @@
+HISTORY
+=======
+
+1.2.0 (2026-12-04)
+==================
+
+Upgrading
+
+* Requires django-lfs 1.5.
+* With lfs-gtm installed, lfs-gtm 1.2 or newer is needed (check and pay uses its ``shipping_payment_info_script`` tag).
+* Clear the cache after deploying: LFS caches the rendered product lists.
+
+Added
+
+* Category pages: icon pagination; page links swap only the product list.
+* Filter portlet: price slider with fields for exact amounts; below xl folded behind a button with the number of set
+  filters.
+* Product page: after a variant change the variant's URL in the address bar and a notice; reviews tab with average,
+  cards and a write button; attachments as a list; bulk prices (lfs-bulk-prices) as a fold-out line.
+* Checkout: styled pages for a cancelled or failed PayPal payment (lfs-paypal 2.1); the buy button spins and is
+  locked while the order is sent, for every payment method; under a card error of lfs-stripe a link to another
+  payment method.
+* GA4 events ``add_shipping_info`` and ``add_payment_info`` on check and pay (with lfs-gtm).
+* ``og:description`` on category, product, page, start, manufacturer and contact pages.
+
+Changed
+
+* Header: below 992 px a band with a "Categories" button and the search field.
+* Product cards: equally high per row, two per row from 576 px with the image above the text, descriptions end
+  after three lines.
+* Filter portlet as a card with product counts as badges.
+* Start page carousel: each slide is a card with image and text side by side.
+* Product page: framed price box, variant list (shared properties once) and accessories (full names); configurable
+  products with labelled full-width fields and the server's errors at their fields.
+* Added-to-cart page framed; accessories are added there in place and the cart badge follows.
+* My-account pages reworked; thank-you page with the order's key data.
+* Category heading and description above the columns; side columns whose portlets show nothing are left out.
+
+Removed
+
+* ``lfs/checkout/one_page_checkout.html`` and its styles; the pay link on the thank-you page; the theme's own
+  ``slots_information`` tag (django-lfs's ``lfs_slots_information`` replaces it).
+
+Fixed
+
+* The paid mail crashed for configurable products with option prices, which also broke the PayPal return.
+* Filtering nested a new product list in the old one, so the grid got narrower.
+* The Stripe spinner never showed.
+* The terms error on check and pay shows as text with django-lfs before and after 1.5.
+* The pagination's "first page" link pointed to ``?start=None``.
