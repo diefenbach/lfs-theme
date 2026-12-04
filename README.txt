@@ -42,6 +42,7 @@ CSS and the vendored libraries (Bootstrap, Bootstrap Icons, Swiper, htmx) are bu
     npm install
     npm run build        # vendor files and CSS
     npm run build:css    # theme CSS and Bootstrap, after changing the SCSS
+    npm run watch:css    # the same, again on every save of an SCSS file
 
 Commit the built CSS with the SCSS; CI rebuilds it and fails when the two differ.
 
