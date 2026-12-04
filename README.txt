@@ -43,9 +43,11 @@ CSS and the vendored libraries (Bootstrap, Bootstrap Icons, Swiper, htmx) are bu
     npm run build        # vendor files and CSS
     npm run build:css    # theme CSS and Bootstrap, after changing the SCSS
 
-Tests::
+Tests, with the published django-lfs and add-ons from PyPI (needs uv)::
 
-    pytest lfs_theme/tests
+    uv sync --all-groups
+    bin/test
+    uv run ruff check . && uv run ruff format --check .
 
 License
 =======
