@@ -8,8 +8,15 @@ lfs.db
 *eggs/
 *parts/
 *bin/
+!/bin/
 *downloads/
 *sitestatic/
 *media/
 *dist/
 *build/
+uv.lock
+
+# Coverage
+.coverage
+.coverage.*
+coverage.json
