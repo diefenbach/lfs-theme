@@ -1,6 +1,13 @@
 HISTORY
 =======
 
+1.2.1 (2026-12-05)
+==================
+
+Fixed
+
+* The standard price of a configurable product lost its asterisk once an option changed the price.
+
 1.2.0 (2026-12-04)
 ==================
 
