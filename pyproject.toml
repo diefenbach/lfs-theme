@@ -6,7 +6,7 @@ build-backend = "setuptools.build_meta"
 name = "lfs-theme"
 dynamic = ["version"]
 description = "The default theme for LFS"
-readme = "README.txt"
+readme = "README.md"
 license = "BSD-3-Clause AND MIT AND 0BSD"
 license-files = ["LICENSE.txt"]
 authors = [{ name = "Kai Diefenbach" }]
