@@ -1,3 +1,9 @@
+> **This package is no longer maintained.** Since django-lfs 1.6 the default theme is part of django-lfs as
+> `lfs.theme`, in `LFS_APPS`, with its URLs in `lfs.core.urls`. Remove `lfs_theme` from `INSTALLED_APPS` and its URL
+> include, and uninstall lfs-theme; see the
+> [upgrade notes](https://docs.django-lfs.com/introduction/upgrade_notes.html). The history of this repository
+> continues in [django-lfs](https://github.com/diefenbach/django-lfs/tree/main/lfs/theme).
+
 # What is it?
 
 The default theme for LFS (django-lfs), an online shop based on Django: a responsive Bootstrap 5 storefront with
