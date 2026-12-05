@@ -1,6 +1,15 @@
 HISTORY
 =======
 
+1.2.2 (2026-12-05)
+==================
+
+Changed
+
+* Last release: the theme is part of django-lfs 1.6 as ``lfs.theme``. Remove ``lfs_theme`` from
+  ``INSTALLED_APPS`` and its URL include, and uninstall lfs-theme; see the upgrade notes of django-lfs.
+* Requires django-lfs below 1.6.
+
 1.2.1 (2026-12-05)
 ==================
 
